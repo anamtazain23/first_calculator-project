@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+</head>
+<body>
+    <div class="calc">
+        <input type="text" placeholder="0" id="cinput">
+        <div>
+            <button type="button" class="ac" id="btn" onclick="clr()">AC</button>
+            <button type="button" class="del"  id="btn" onclick="dltval()">DEL</button>
+            <button type="button" class="opr"  id="btn" onclick="opr('%')">%</button>
+            <button type="button" class="opr"  id="btn" onclick="opr('/')">/</button>
+        </div>
+        <div>
+            <button type="button"  id="btn" onclick="num(7)">7</button>
+            <button type="button"  id="btn" onclick="num(8)">8</button>
+            <button type="button"  id="btn" onclick="num(9)">9</button>
+            <button type="button"  id="btn" class="opr" onclick="opr('*')">x</button>
+        </div>
+        <div>
+            <button type="button"  id="btn" onclick="num(4)">4</button>
+            <button type="button"  id="btn" onclick="num(5)">5</button>
+            <button type="button"  id="btn" onclick="num(6)">6</button>
+            <button type="button"   id="btn" class="opr" onclick="opr('-')">-</button>
+        </div>
+        <div>
+            <button type="button"  id="btn" onclick="num(3)">3</button>
+            <button type="button"   id="btn" onclick="num(2)">2</button>
+            <button type="button"  id="btn" onclick="num(1)">1</button>
+            <button type="button"   id="btn" class="opr" onclick="opr('+')">+</button>
+        </div>
+        <div>
+            <button type="button"  id="btn" onclick="num('00')">00</button>
+            <button type="button"   id="btn" onclick="num(0)">0</button>
+            <button type="button"  id="btn" onclick="num('.')">.</button>
+            <button type="button"  id="btn" class="eqlbtn" onclick="caculate()">=</button>
+        </div>
+    </div>
+
+
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>

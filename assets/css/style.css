@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: "Poppins", serif;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(45deg, rgb(9, 9, 9), rgb(58, 58, 58));
+}
+.calc{
+    /* border: 1px solid gray; */
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px 5px rgba(53, 53, 53, 0.658);
+}
+input{
+    width: 100%;
+    background-color: transparent;
+    padding: 25px;
+    font-size: 25px;
+    border: none;
+    color: white;
+    text-align: right;
+    cursor: pointer;
+    box-shadow: 1px 1px 12px rgba(73, 73, 73, 0.747);
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+button{
+    border: none;
+    width: 70px;
+    height: 70px;
+    margin: 10px;
+    border-radius: 50%;
+    font-size: 20px;
+    background: transparent;
+    color: white;
+    box-shadow: 2px 2px 14px rgba(73, 73, 73, 0.747);
+    cursor: pointer;
+}
+.eqlbtn{
+    background-color: rgb(254, 116, 66);
+}
+.opr{
+    color: rgb(39, 164, 39);
+}
+.del{
+    background-color: rgba(192, 27, 27, 0.783);
+}
+.ac{
+    background-color: rgb(92, 90, 90);
+}
+#btn:hover{
+    background-color: rgba(0, 0, 0, 0.412);
+}
